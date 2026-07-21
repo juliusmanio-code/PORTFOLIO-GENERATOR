@@ -11,6 +11,10 @@ export const LOCAL_DICTIONARY: Record<string, string> = {
   'MIXTURE': 'A material made up of two or more different chemical substances which are not chemically bonded.',
   'DISSOLVE': 'To mix completely with a liquid, forming a clear solution where the particles are no longer visible.',
   'SATURATED': 'A solution that has dissolved as much solute as it can possibly hold under normal conditions.',
+  'UNSATURATED': 'A solution that contains less dissolved solute than it is capable of holding, meaning more solute can still dissolve.',
+  'UN SATURATED': 'A solution that contains less dissolved solute than it is capable of holding, meaning more solute can still dissolve.',
+  'SUPERSATURATED': 'A solution that contains more dissolved solute than is normally possible at a given temperature, making it highly unstable.',
+  'SUPER SATURATED': 'A solution that contains more dissolved solute than is normally possible at a given temperature, making it highly unstable.',
   'SUSPENSION': 'A mixture in which particles can be seen and easily separated by settling or filtration.',
   'CONCENTRATION': 'The measure of how much solute is dissolved in a specific volume of solution.',
 

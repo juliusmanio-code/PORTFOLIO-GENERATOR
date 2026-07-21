@@ -277,6 +277,9 @@ export default function HomeScreen({
                 <p>
                   Welcome to the <strong>Word Scramble: Classroom Edition</strong>! Designed specifically for teachers and elementary / secondary school classrooms.
                 </p>
+                <div className="p-3 border-2 border-black bg-[#4D96FF]/10 text-black dark:text-slate-200">
+                  <span className="font-black uppercase text-[#4D96FF]">Developer:</span> <strong className="font-extrabold uppercase">JULIUS C. MANIO</strong>, Master Teacher I of Quirino High School.
+                </div>
                 <p>
                   Easily configure, generate, and host interactive word puzzle challenges directly from interactive whiteboards, smart panels, tablets, or televisions.
                 </p>

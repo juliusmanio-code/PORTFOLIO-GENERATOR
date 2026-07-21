@@ -90,7 +90,7 @@ export const DEFAULT_GAMES: GameConfig[] = [
     id: 'default-solutions-solubility',
     title: 'Solutions & Solubility',
     topic: 'Chemistry Basics',
-    words: ['SOLUTE', 'SOLVENT', 'SOLUBILITY', 'SOLUBLE', 'INSOLUBLE', 'MIXTURE', 'DISSOLVE', 'SATURATED', 'SUSPENSION', 'CONCENTRATION'],
+    words: ['SOLUTE', 'SOLVENT', 'SOLUBILITY', 'SOLUBLE', 'INSOLUBLE', 'MIXTURE', 'DISSOLVE', 'SATURATED', 'UNSATURATED', 'SUPERSATURATED', 'SUSPENSION', 'CONCENTRATION'],
     difficulty: 'medium',
     timerEnabled: true,
     timerDuration: 45,
