@@ -1,0 +1,6 @@
+{
+  "name": "Word Scramble Classroom Edition",
+  "description": "A fully customizable word scramble game designed for school teachers to create and run interactive vocabulary lessons powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
